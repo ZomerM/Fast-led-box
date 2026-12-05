@@ -5,6 +5,7 @@
 ---
 
 ## 🛠 Необходимые компоненты
+<img width="427" height="320" alt="image" src="https://github.com/user-attachments/assets/446e8631-6bec-44b4-bf8a-a076765bf8dd" />
 
 * **Микроконтроллер:** Arduino Nano (ATmega328P, Old Bootloader) с разъемом Type-C / Mini-USB
 * **Светодиодный модуль:** Линейка или кольцо на 8 адресных светодиодов (WS2812B)
@@ -38,6 +39,7 @@
 ---
 
 ## 🎮 Управление
+<img width="427" height="320" alt="image" src="https://github.com/user-attachments/assets/fe7c936c-fa2a-46c2-851d-b1a78a0ee46a" />
 
 Устройство включается сразу при подаче питания в **Режиме 0 (Однотонное свечение)**.
 
@@ -60,6 +62,7 @@
 ---
 
 ## ✨ Режимы работы
+<img width="427" height="320" alt="image" src="https://github.com/user-attachments/assets/488532c0-0cd9-45a2-af30-1bb21cea296f" />
 
 0. **Однотонный свет** — статичное свечение выбранным цветом.
 1. **Бегущая строка (Вправо)** — огонек бежит от 1-го к 8-му диоду *(настраивается цвет)*.
